@@ -1,0 +1,23 @@
+[
+  {
+    "name": "github/docs",
+    "url": "https://github.com/github/docs",
+    "description": "Open source documentation for GitHub.",
+    "language": "JavaScript",
+    "starredAt": "2025-03-12"
+  },
+  {
+    "name": "microsoft/TypeScript",
+    "url": "https://github.com/microsoft/TypeScript",
+    "description": "The TypeScript programming language.",
+    "language": "TypeScript",
+    "starredAt": "2025-02-26"
+  },
+  {
+    "name": "facebook/react",
+    "url": "https://github.com/facebook/react",
+    "description": "A library for building user interfaces.",
+    "language": "JavaScript",
+    "starredAt": "2025-01-18"
+  }
+]
